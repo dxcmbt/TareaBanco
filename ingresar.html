@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Usuario</title>
+    <link rel="stylesheet" href="css/ingresar_style.css">
+</head>
+
+<body>
+    <div class="tarjeta">
+        <h1>
+            <label>Cuenta Rut:</label>
+            <br>
+            <span style="color: #000; font-weight: bold;">0021431931</span>
+        </h1>
+    </div>
+    <div class="tarjeta">
+        <label>Saldo disponible:</label>
+        <span class="monto-grande">$<span id="monto-dinamico">0</span></span>
+    </div>
+    <div class="tarjeta">
+        <form id="form-movimientos" onsubmit="preventFormSubmit(event)">
+            <label style="font-weight: bold;">Ingresar monto:</label>
+            <br>
+            <input type="number" id="montoIngresar" placeholder="Ej: 10000" required>
+            <br>
+            <button type="button" class="btn-ingresar" onclick="operacionDinero('ingresar')">Ingresar Dinero</button>
+            <hr class="divisor">
+            <label style="font-weight: bold;">Retirar dinero:</label>
+            <br>
+            <input type="number" id="montoRetirar" placeholder="Ej: 5000">
+            <br>
+            <button type="button" class="btn-retirar" onclick="operacionDinero('retirar')">Retirar Dinero</button>
+            <br><br>
+            <button type="submit" class="btn-cerrar" onclick="window.location.href='banco.html'">Cerrar Sesión</button>
+        </form>
+    </div>
+
+    <script src="js/ingresar.js"></script>
+</body>
+
+</html>

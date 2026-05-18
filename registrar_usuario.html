@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Banca en Línea</title>
+    <link rel="stylesheet" href="css/bancaEnLinea.css">
+</head>
+
+<body>
+    <main>
+        <center>
+            <form id="formRegistro" class="formRegistro">
+                <br></br>
+                <h1> 🏦 Registro RoBanco 💰 </h1>
+                <br></br>
+
+                <label for="name">Nombre Usuario</label><br></br>
+                <input type="text" id="name" name="name" required minlength="3" max="30" placeholder="Ej: dxcmt"
+                    pattern="^[a-zA-Z\s]+$">
+
+                <br></br>
+                <label for="Correo">Correo Electrónico:</label><br></br>
+                <input type="email" id="Correo" name="Correo" required minlength="5" maxlength="50"
+                    placeholder="Ej: ejemplo@gmail.com" pattern="^[a-zA-Z0-9]+@[a-zA-Z0-9]+\.[a-zA-Z0-9]+">
+                <br></br>
+
+                <label for="rut">Ingrese su RUT (Con guion):</label><br></br>
+                <input type="text" id="rut" name="rut" required minlength="8" maxlength="12"
+                    placeholder="Ej: 12345678-9" pattern="^\d{7,8}-[kK\d]$">
+
+                <br></br>
+
+                <label for="Clave">Crea tu clave:</label><br></br>
+                <input type="password" id="Clave" name="Contraseña" required minlength="4" maxlength="20"
+                    placeholder="Mínimo 4 caracteres">
+                <br></br>
+
+                <label for="ConfirmarClave">Confirmar Clave:</label><br></br>
+                <input type="password" id="ConfirmarClave" name="ConfirmarContraseña" required minlength="4"
+                    maxlength="20" placeholder="Mínimo 4 caracteres">
+                <br></br>
+
+                <button type="submit">Guardar Usuario</button>
+                <br></br>
+                <a>Al crear tu cuenta, aceptas nuestros
+                    <a href="TerminosyCondiciones.html" target="_blank">Términos y Condiciones</a>.</a><br></br>
+                <br></br>
+            </form>
+        </center>
+
+        <script src="js/registro.js"></script>
+    </main>
+</body>
+
+</html>
